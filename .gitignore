@@ -1,0 +1,5 @@
+Debug/
+Release/
+mx.scratch
+*.launch
+.settings/language.settings.xml
