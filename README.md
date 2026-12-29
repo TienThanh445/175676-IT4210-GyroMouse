@@ -15,14 +15,6 @@
 3. Nhấn nhanh nút B1 để click trái, giữ 1 giây để đặt lại tư thế gốc.
 4. Góc tự về 0 khi con trỏ đang đứng yên hoặc khi đặt kit xuống bàn, để chống trôi.
 
-### Video demo
-
-*(Chưa có, sẽ bổ sung)*
-
-### Ảnh sản phẩm
-
-*(Chưa có, sẽ bổ sung vào thư mục `images`)*
-
 ## TÁC GIẢ
 
 - Tên nhóm: ......
@@ -104,7 +96,6 @@ Mỗi lúc chỉ làm một việc: đang cuộn thì con trỏ đứng yên, đ
 | Đường dẫn | Nội dung |
 |--|--|
 | `Core/Src`, `Core/Inc` | Code của nhóm: `app`, `tilt`, `gyro`, `config`. `main.c` do CubeMX sinh, nhóm chỉ thêm 3 dòng |
-| `images` | Ảnh và video sản phẩm |
 | `ChuotCanBang.ioc` | Cấu hình chân và ngoại vi, mở bằng STM32CubeMX |
 | `USB_DEVICE`, `Middlewares`, `Drivers` | Thư viện USB HID và HAL do CubeMX sinh |
 
@@ -153,10 +144,4 @@ Nếu con trỏ chạy ngược hướng, đổi `HUONG_X`, `HUONG_Y`, `HUONG_CU
 
 ## KẾT QUẢ
 
-*(Chưa đo trên kit thật, sẽ bổ sung)*
-
-| Phép thử | Tắt chống trôi (`TU_VE_0 = 0`) | Bật chống trôi (`TU_VE_0 = 1`) |
-|--|--|--|
-| Cầm phẳng trên tay 60 giây: roll, pitch lệch bao nhiêu độ | | |
-| Dùng liên tục 3 phút rồi để phẳng: lệch bao nhiêu độ | | |
-| Con trỏ có tự chạy khi đã để phẳng không | | |
+Video demo: *(Chưa có, sẽ bổ sung)*
