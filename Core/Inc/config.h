@@ -5,7 +5,7 @@
 /* HƯỚNG: nếu con trỏ chạy ngược thì đổi 1 thành -1.
  * Nếu nghiêng ngang mà con trỏ lại chạy dọc thì đổi DOI_TRUC thành 1. */
 #define DOI_TRUC      0
-#define HUONG_X       -1
+#define HUONG_X       1
 #define HUONG_Y       1
 #define HUONG_CUON    1
 

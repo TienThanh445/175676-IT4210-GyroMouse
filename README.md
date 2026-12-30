@@ -17,14 +17,14 @@
 
 ## TÁC GIẢ
 
-- Tên nhóm: ......
+**Nhóm:** Ext
 
 | STT | Họ tên | MSSV | Công việc |
-|--:|--|--|--|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
+|:-:|--|:-:|--|
+| 1 | Đoàn Tiến Thành | 20235223 | Cấu hình CubeMX, USB HID, ghép chương trình (`app.c`) |
+| 2 | Lê Quý Thành | 20230067 | Đọc gyro qua SPI5, đo độ lệch lúc khởi động (`gyro.c`) |
+| 3 | Cao Huy Thịnh | 20230069 | Tính góc nghiêng, chống trôi (`tilt.c`) |
+| 4 | Sái Văn Hiếu | 20230027 | Con trỏ, cuộn trang, nút B1, kiểm thử, video (`tilt.c`, `config.h`) |
 
 ## MÔI TRƯỜNG HOẠT ĐỘNG
 
@@ -144,4 +144,4 @@ Nếu con trỏ chạy ngược hướng, đổi `HUONG_X`, `HUONG_Y`, `HUONG_CU
 
 ## KẾT QUẢ
 
-Video demo: *(Chưa có, sẽ bổ sung)*
+[Video demo](https://youtube.com/shorts/6lc8TNZiMU8)
